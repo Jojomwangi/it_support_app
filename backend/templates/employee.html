@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Employee Dashboard</title>
+  <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+  <h1>Report an IT Issue</h1>
+  <form id="issueForm">
+    <label>Title:</label>
+    <input type="text" id="issueTitle" required>
+
+    <label>Description:</label>
+    <textarea id="issueDescription" required></textarea>
+
+    <label>Floor:</label>
+    <select id="floor" required>
+      <option value="">Select</option>
+      <option>Ground</option>
+      <option>1st</option>
+      <option>2nd</option>
+      <option>3rd</option>
+    </select>
+
+    <label>Department:</label>
+    <input type="text" id="department" required>
+
+    <label>Urgency:</label>
+    <select id="urgency" required>
+      <option value="">Select</option>
+      <option>Low</option>
+      <option>Medium</option>
+      <option>High</option>
+    </select>
+
+    <button type="submit">Submit</button>
+  </form>
+  <p id="statusMessage"></p>
+
+  <script src="{{ url_for('static', filename='js/issues.js') }}"></script>
+</body>
+</html>

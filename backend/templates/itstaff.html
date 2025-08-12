@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>IT Staff Dashboard</title>
+  <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+  <script src="{{ url_for('static', filename='itstaff.js') }}" defer></script>
+</head>
+<body>
+  <h1>IT Staff Dashboard</h1>
+  <table border="1" id="issuesTable">
+    <thead>
+      <tr>
+        <th>Service Number</th>
+        <th>Description</th>
+        <th>Urgency</th>
+        <th>Status</th>
+        <th>Update Status</th>
+      </tr>
+    </thead>
+    <tbody></tbody>
+  </table>
+  <script src="{{ url_for('static', filename='itstaff.js') }}" defer></script>
+</body>
+</html>

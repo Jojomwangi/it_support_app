@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>IT Support - Home</title>
+  <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+  <h1>Welcome to IT Support System</h1>
+
+  <nav>
+    {% if session.get('loggedin') %}
+      <span>Hi, {{ session.get('role') | capitalize }}</span>
+      <a href="{{ url_for('logout') }}">
+        <button type="button">Logout</button>
+      </a>
+    {% else %}
+      <a href="{{ url_for('login') }}">
+        <button type="button">Login</button>
+      </a>
+      <a href="{{ url_for('register') }}">
+        <button type="button">Sign Up</button>
+      </a>
+    {% endif %}
+  </nav>
+
+</body>
+</html>
